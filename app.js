@@ -9,7 +9,10 @@ const pages = {
       <hr class="intro-rule">
       <section class="story-copy">
         <h2 class="section-title">My story</h2>
-        <p class="body-copy">Biography coming soon.</p>
+        <p class="body-copy">My name is Nicolas Santana Lopes. I am 17 years old, Brazilian, and from Joinville, Santa Catarina. I have always loved building things and finding solutions to different problems. Looking back, I think this curiosity has always been a big part of who I am.
+        I started coding when I was 13, and since then, I have constantly wanted to understand more about computers and what I can create with them. Programming became more than just a hobby to me; it became a way of thinking, exploring ideas, and turning them into something real.
+        I also grew up playing basketball. I trained hard for years and eventually had the opportunity to win a championship with my school. Basketball taught me that improvement comes from consistency, discipline, and being willing to keep working even when things get difficult.
+        One thing that describes me well is that when I start something, I want to finish it properly. I do not like leaving things half-done or knowing that I could have done better. Whether I am coding, playing basketball, or working on something I care about, I always try to give my best and leave things better than I found them..</p>
       </section>
       <div class="section-bottom">
         <a class="text-link" href="#person">The person <span aria-hidden="true">→</span>
@@ -27,11 +30,11 @@ const pages = {
       <div class="traits">
         <section class="trait">
           <h2>My approach</h2>
-          <p>How I handle challenges.</p>
+          <p>I always start by identifying the problem, understanding the challenge, and analyzing it. Then, I look for ways to solve it. Organization is key to solving complex problems. When I organize the process step by step, it becomes clear what I need to do to achieve the desired result.</p>
         </section>
         <section class="trait">
           <h2>Working with others</h2>
-          <p>Communication and teamwork.</p>
+          <p>I always try to understand other people's opinions and points of view. Everyone has ideas; some may be good, while others may not work as well. What matters to me is listening to others and knowing how to discuss different ideas respectfull.</p>
         </section>
         <section class="trait">
           <h2>My values</h2>
@@ -39,7 +42,7 @@ const pages = {
         </section>
         <section class="trait">
           <h2>Outside work</h2>
-          <p>Interests and hobbies.</p>
+          <p>One of my favorite hobbies is studying math. Beyond technology, I believe math is essential for developing critical thinking and improving the way I approach problems.</p>
         </section>
       </div>
       <div class="section-bottom">
