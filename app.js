@@ -10,9 +10,9 @@ const pages = {
       <section class="story-copy">
         <h2 class="section-title">My story</h2>
         <p class="body-copy">My name is Nicolas Santana Lopes. I am 17 years old, Brazilian, and from Joinville, Santa Catarina. I have always loved building things and finding solutions to different problems. Looking back, I think this curiosity has always been a big part of who I am.
-        I started coding when I was 13, and since then, I have constantly wanted to understand more about computers and what I can create with them. Programming became more than just a hobby to me; it became a way of thinking, exploring ideas, and turning them into something real.
-        I also grew up playing basketball. I trained hard for years and eventually had the opportunity to win a championship with my school. Basketball taught me that improvement comes from consistency, discipline, and being willing to keep working even when things get difficult.
-        One thing that describes me well is that when I start something, I want to finish it properly. I do not like leaving things half-done or knowing that I could have done better. Whether I am coding, playing basketball, or working on something I care about, I always try to give my best and leave things better than I found them..</p>
+        <br><br>I started coding when I was 13, and since then, I have constantly wanted to understand more about computers and what I can create with them. Programming became more than just a hobby to me; it became a way of thinking, exploring ideas, and turning them into something real.
+        <br><br>I also grew up playing basketball. I trained hard for years and eventually had the opportunity to win a championship with my school. Basketball taught me that improvement comes from consistency, discipline, and being willing to keep working even when things get difficult.
+        <br><br>One thing that describes me well is that when I start something, I want to finish it properly. I do not like leaving things half-done or knowing that I could have done better. Whether I am coding, playing basketball, or working on something I care about, I always try to give my best and leave things better than I found them..</p>
       </section>
       <div class="section-bottom">
         <a class="text-link" href="#person">The person <span aria-hidden="true">→</span>
@@ -38,7 +38,7 @@ const pages = {
         </section>
         <section class="trait">
           <h2>My values</h2>
-          <p>What guides my decisions.</p>
+          <p>I value determination, focus, resilience, and responsibility. When I set a goal, I commit myself to it and remain focused even when the process becomes difficult. I see challenges as opportunities to learn, improve, and find a different approach rather than reasons to give up.</p>
         </section>
         <section class="trait">
           <h2>Outside work</h2>
@@ -63,21 +63,21 @@ const pages = {
           <span class="trait-number">01</span>
           <div>
             <h2>Technical skills</h2>
-            <p>Languages, frameworks, and tools.</p>
+            <p>Python</p>
           </div>
         </section>
         <section class="skill-row">
           <span class="trait-number">02</span>
           <div>
             <h2>Currently studying</h2>
-            <p>Courses and topics in progress.</p>
+            <p>Redis, Data Modelling</p>
           </div>
         </section>
         <section class="skill-row">
           <span class="trait-number">03</span>
           <div>
             <h2>Next to learn</h2>
-            <p>Technologies I want to explore.</p>
+            <p>AI, ML</p>
           </div>
         </section>
       </div>
@@ -98,12 +98,12 @@ const pages = {
         <section class="timeline-item">
           <p class="eyebrow">Current</p>
           <h2>Current role</h2>
-          <p>Company, responsibilities, and key contributions.</p>
+          <p>DATA/AI Intern at selbetti.</p>
         </section>
         <section class="timeline-item">
           <p class="eyebrow">Previous</p>
           <h2>Previous experience</h2>
-          <p>Past roles and achievements.</p>
+          <p></p>
         </section>
       </div>
       <div class="section-bottom">
@@ -122,15 +122,15 @@ const pages = {
       <section class="project-row">
         <span class="project-index">01</span>
         <div>
-          <h2>Project one</h2>
-          <p>Project description and technologies.</p>
+          <h2>Chatbot</h2>
+          <p>A conversational AI designed to assist users with information and tasks.</p>
         </div>
       </section>
       <section class="project-row">
         <span class="project-index">02</span>
         <div>
-          <h2>Project two</h2>
-          <p>Project description and technologies.</p>
+          <h2>Pedestrian Detection.</h2>
+          <p>An computer vision project aimed at identifying and tracking pedestrians in real-time video feeds.</p>
         </div>
       </section>
       <section class="project-row">
