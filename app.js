@@ -55,29 +55,43 @@ const pages = {
     label: 'Skills & learning',
     number: '03',
     heading: 'Skills & learning.',
-    lede: 'What I know and what I want to learn.',
+    lede: 'Building stronger foundations across software engineering, data, and AI.',
     body: `
       <hr class="intro-rule">
       <div class="skills-list">
         <section class="skill-row">
           <span class="trait-number">01</span>
           <div>
-            <h2>Technical skills</h2>
-            <p>Python</p>
+            <h2><i class="devicon-python-plain" aria-hidden="true"></i> Core & Data</h2>
+            <p>Python · Pandas · NumPy · scikit-learn</p>
           </div>
         </section>
         <section class="skill-row">
           <span class="trait-number">02</span>
           <div>
-            <h2>Currently studying</h2>
-            <p>Redis, Data Modelling</p>
+            <h2><i class="devicon-redis-plain" aria-hidden="true"></i> AI & Data Infrastructure</h2>
+            <p>Redis · Qdrant · Data Modeling · Data & AI Pipelines</p>
           </div>
         </section>
         <section class="skill-row">
           <span class="trait-number">03</span>
           <div>
-            <h2>Next to learn</h2>
-            <p>AI, ML</p>
+            <h2><i class="devicon-fastapi-plain" aria-hidden="true"></i> Engineering & Architecture</h2>
+            <p>Pipeline Design · System Architecture · FastAPI · API Development</p>
+          </div>
+        </section>
+        <section class="skill-row">
+          <span class="trait-number">04</span>
+          <div>
+            <h2><span class="skill-symbol" aria-hidden="true">↔</span> Business & Communication</h2>
+            <p>Client Communication · Requirements Analysis · Business-to-Technical Translation</p>
+          </div>
+        </section>
+        <section class="skill-row">
+          <span class="trait-number">05</span>
+          <div>
+            <h2><span class="skill-symbol" aria-hidden="true">+</span> Currently Improving</h2>
+            <p>Advanced Python · Data & AI Engineering · ML Engineering · FastAPI</p>
           </div>
         </section>
       </div>
@@ -88,64 +102,102 @@ const pages = {
     `
   },
   experience: {
-    label: 'Experience',
-    number: '04',
-    heading: 'Experience.',
-    lede: 'Where I’ve worked and what I’ve contributed.',
-    body: `
-      <hr class="intro-rule">
-      <div class="timeline">
-        <section class="timeline-item">
-          <p class="eyebrow">Current</p>
-          <h2>Current role</h2>
-          <p>DATA/AI Intern at selbetti.</p>
-        </section>
-        <section class="timeline-item">
-          <p class="eyebrow">Previous</p>
-          <h2>Previous experience</h2>
-          <p></p>
-        </section>
-      </div>
-      <div class="section-bottom">
-        <a class="text-link" href="#projects">Selected projects <span aria-hidden="true">→</span>
+  label: 'Experience',
+  number: '04',
+  heading: 'Experience.',
+  lede: 'My first professional experience in Data & AI engineering.',
+  body: `
+    <hr class="intro-rule">
+
+    <div class="timeline">
+      <section class="timeline-item">
+        <p class="eyebrow">December 2025 — Present</p>
+        <h2>Data & AI Engineering Intern</h2>
+
+        <p>
+          <strong>Selbetti</strong><br>
+          Working on data and AI solutions involving data mapping,
+          automation scripts, pipeline design, and system integrations.
+          I also collaborate with clients to understand business requirements
+          and translate them into technical solutions.
+        </p>
+      </section>
+    </div>
+
+    <div class="section-bottom">
+      <a class="text-link" href="#projects">
+        Selected projects <span aria-hidden="true">→</span>
       </a>
     </div>
-    `
-  },
+  `
+},
   projects: {
-    label: 'Selected projects',
-    number: '05',
-    heading: 'Selected projects.',
-    lede: 'Projects I’m building and developing.',
-    body: `
-      <hr class="intro-rule">
-      <section class="project-row">
-        <span class="project-index">01</span>
-        <div>
-          <h2>Chatbot</h2>
-          <p>A conversational AI designed to assist users with information and tasks.</p>
-        </div>
-      </section>
-      <section class="project-row">
-        <span class="project-index">02</span>
-        <div>
-          <h2>Pedestrian Detection.</h2>
-          <p>An computer vision project aimed at identifying and tracking pedestrians in real-time video feeds.</p>
-        </div>
-      </section>
-      <section class="project-row">
-        <span class="project-index">03</span>
-        <div>
-          <h2>Project three</h2>
-          <p>Project description and technologies.</p>
-        </div>
-      </section>
-      <div class="section-bottom">
-        <a class="text-link" href="#story">My story <span aria-hidden="true">↑</span>
+  label: 'Selected projects',
+  number: '05',
+  heading: 'Selected projects.',
+  lede: 'A selection of projects across generative AI and computer vision.',
+  body: `
+    <hr class="intro-rule">
+
+    <section class="project-row">
+      <span class="project-index">01</span>
+
+      <div>
+        <h2>
+          <a
+            href="https://github.com/nicolaslops/chatbot"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            AI Coder <span aria-hidden="true">↗</span>
+          </a>
+        </h2>
+
+        <p>
+          A Streamlit-based AI assistant that uses the Groq API and a
+          structured system prompt to provide focused Python support while
+          maintaining conversation history.
+        </p>
+
+        <p class="project-meta">
+          Python · Streamlit · Groq API · Prompt Engineering
+        </p>
+      </div>
+    </section>
+
+    <section class="project-row">
+      <span class="project-index">02</span>
+
+      <div>
+        <h2>
+          <a
+            href="https://github.com/nicolaslops/pedestrian-detection"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pedestrian Detection <span aria-hidden="true">↗</span>
+          </a>
+        </h2>
+
+        <p>
+          A computer vision application that processes video frame by frame
+          and uses a pre-trained Haar Cascade classifier to detect pedestrians
+          and display bounding boxes around them.
+        </p>
+
+        <p class="project-meta">
+          Python · OpenCV · Computer Vision · Haar Cascade
+        </p>
+      </div>
+    </section>
+
+    <div class="section-bottom">
+      <a class="text-link" href="#story">
+        My story <span aria-hidden="true">↑</span>
       </a>
     </div>
-    `
-  }
+  `
+}
 };
 const main = document.getElementById('main');
 function renderPage(moveFocus = false) {

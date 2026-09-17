@@ -388,9 +388,34 @@ main {
 }
 
 .skill-row h2 {
+  display:flex;
+  align-items:center;
+  gap:11px;
   font-size:19px;
   font-weight:600;
   margin:0 0 9px
+}
+
+.skill-row h2 i,
+.skill-symbol {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:21px;
+  min-width:21px;
+  height:21px;
+  color:#4f4f4f;
+  font-size:20px;
+  font-style:normal;
+  font-weight:500;
+  line-height:1;
+  opacity:.86
+}
+
+.skill-symbol {
+  border:1px solid #a8a8a8;
+  border-radius:50%;
+  font-size:13px
 }
 
 .skill-row p {
