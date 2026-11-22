@@ -10,7 +10,7 @@ const pages = {
       <section class="story-copy">
         <h2 class="section-title">My story</h2>
         <p class="body-copy">My name is Nicolas Santana Lopes. I am 17 years old, Brazilian, and from Joinville, Santa Catarina. I have always loved building things and finding solutions to different problems. Looking back, I think this curiosity has always been a big part of who I am.
-        <br><br>I started coding when I was 13, and since then, I have constantly wanted to understand more about computers and what I can create with them. Programming became more than just a hobby to me; it became a way of thinking, exploring ideas, and turning them into something real.
+        <br><br>I started coding when I was 13, and since then, I have used code to create solutions. I build software and programs that explore my imagination — turning ideas into something real.
         <br><br>I also grew up playing basketball. I trained hard for years and eventually had the opportunity to win a championship with my school. Basketball taught me that improvement comes from consistency, discipline, and being willing to keep working even when things get difficult.
         <br><br>One thing that describes me well is that when I start something, I want to finish it properly. I do not like leaving things half-done or knowing that I could have done better. Whether I am coding, playing basketball, or working on something I care about, I always try to give my best and leave things better than I found them..</p>
       </section>
