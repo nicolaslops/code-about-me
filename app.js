@@ -111,7 +111,7 @@ const pages = {
 
     <div class="timeline">
       <section class="timeline-item">
-        <p class="eyebrow">December 2025 — Present</p>
+        <p class="eyebrow">December 2025 — December 2, 2026</p>
         <h2>Data & AI Engineering Intern</h2>
 
         <p>
