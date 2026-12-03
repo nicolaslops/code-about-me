@@ -115,7 +115,7 @@ const pages = {
         <h2>Data & AI Engineering Intern</h2>
 
         <p>
-          <strong>Selbetti</strong><br>
+          <strong class="brand-selbetti">Selbetti</strong><br>
           Working on data and AI solutions involving data mapping,
           automation scripts, pipeline design, and system integrations.
           I also collaborate with clients to understand business requirements

@@ -490,6 +490,17 @@ main {
   color:#797979
 }
 
+.brand-selbetti {
+  display:inline-block;
+  color:#00754a;
+  background:linear-gradient(90deg,#e6f3ed 0%,#fff3eb 100%);
+  border-bottom:2px solid #ef8943;
+  padding:2px 8px 3px;
+  border-radius:3px;
+  font-weight:700;
+  letter-spacing:-.2px
+}
+
 .muted-pill {
   border:1px solid #dcdcdc;
   border-radius:3px;
