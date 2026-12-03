@@ -62,21 +62,21 @@ const pages = {
         <section class="skill-row">
           <span class="trait-number">01</span>
           <div>
-            <h2><i class="devicon-python-plain" aria-hidden="true"></i> Core & Data</h2>
+            <h2><i class="devicon-python-plain colored" aria-hidden="true"></i> Core & Data</h2>
             <p>Python · Pandas · NumPy · scikit-learn</p>
           </div>
         </section>
         <section class="skill-row">
           <span class="trait-number">02</span>
           <div>
-            <h2><i class="devicon-redis-plain" aria-hidden="true"></i> AI & Data Infrastructure</h2>
+            <h2><i class="devicon-redis-plain colored" aria-hidden="true"></i> AI & Data Infrastructure</h2>
             <p>Redis · Qdrant · Data Modeling · Data & AI Pipelines</p>
           </div>
         </section>
         <section class="skill-row">
           <span class="trait-number">03</span>
           <div>
-            <h2><i class="devicon-fastapi-plain" aria-hidden="true"></i> Engineering & Architecture</h2>
+            <h2><i class="devicon-fastapi-plain colored" aria-hidden="true"></i> Engineering & Architecture</h2>
             <p>Pipeline Design · System Architecture · FastAPI · API Development</p>
           </div>
         </section>
@@ -159,9 +159,12 @@ const pages = {
           maintaining conversation history.
         </p>
 
-        <p class="project-meta">
-          Python · Streamlit · Groq API · Prompt Engineering
-        </p>
+        <ul class="tech-tags" aria-label="Technologies used">
+          <li class="tech-tag tech-python">Python</li>
+          <li class="tech-tag tech-streamlit">Streamlit</li>
+          <li class="tech-tag tech-groq">Groq API</li>
+          <li class="tech-tag tech-prompt">Prompt Engineering</li>
+        </ul>
       </div>
     </section>
 
@@ -185,9 +188,12 @@ const pages = {
           and display bounding boxes around them.
         </p>
 
-        <p class="project-meta">
-          Python · OpenCV · Computer Vision · Haar Cascade
-        </p>
+        <ul class="tech-tags" aria-label="Technologies used">
+          <li class="tech-tag tech-python">Python</li>
+          <li class="tech-tag tech-opencv">OpenCV</li>
+          <li class="tech-tag tech-vision">Computer Vision</li>
+          <li class="tech-tag tech-haar">Haar Cascade</li>
+        </ul>
       </div>
     </section>
 
