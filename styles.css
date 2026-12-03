@@ -150,16 +150,6 @@ a:focus-visible {
   font-weight:400
 }
 
-.nav-arrow {
-  margin-left:auto;
-  opacity:0;
-  font-size:17px
-}
-
-.sidebar nav a[aria-current=page] .nav-arrow {
-  opacity:1
-}
-
 .sidebar-note {
   padding-left:12px
 }
@@ -778,10 +768,6 @@ main {
 
   .nav-number {
     font-size:10px
-  }
-
-  .nav-arrow {
-    display:none
   }
 
   .content-column {
